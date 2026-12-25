@@ -1,6 +1,5 @@
-input-scripts/node_modules
-input-scripts/input
-input-scripts/output
+import-scripts/node_modules
+import-scripts/output
 publication/fo
 publication/pdf
 publication/html
